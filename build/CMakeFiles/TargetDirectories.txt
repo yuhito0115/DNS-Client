@@ -1,0 +1,3 @@
+/Users/ichinosetakeshijitsunin/dns-client/build/CMakeFiles/dns_client.dir
+/Users/ichinosetakeshijitsunin/dns-client/build/CMakeFiles/edit_cache.dir
+/Users/ichinosetakeshijitsunin/dns-client/build/CMakeFiles/rebuild_cache.dir
